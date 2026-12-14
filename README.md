@@ -1,0 +1,1 @@
+# How-Yisak-Bule-Built-Fideliz-AI-An-Offline-Amharic-English-AI-App-From-Home-in-Ethiopia-Africa
